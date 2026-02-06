@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+font-family: sans-serif;
+}
+body{
+  background: #928cff;
+  display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    gap: 30px;
+}
+.inputs{
+   background: #e4dbdb;
+    padding: 10px;
+    border-radius: 10px;
+    width: 300px;
+    height: 120px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+h2{
+    font-size: 32px;
+}
+.data{
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.data input{
+    padding: 5px;
+    border: 1px solid #928cff;
+    outline: none;
+}.data button{
+    padding: 5px;
+    border: none;
+    background: #928cff;
+    color: white;
+    cursor: pointer;
+}
+.list{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+     align-items: flex-start;
+   
+    
+    
+}
+.box {
+    background: #e4dbdb;
+    padding: 10px;
+    border-radius: 10px;
+    width: 200px;
+    min-height: 200px; /* أضف هذا السطر */
+}
+   
+
+.item{
+    padding: 5px;
+    background: #928cff;
+    color: white;
+    margin: 4px;
+    cursor: move;
+}
+
+
+
+
+
+  
+
+   
